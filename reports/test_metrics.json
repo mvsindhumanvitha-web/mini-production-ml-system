@@ -1,0 +1,318 @@
+{
+  "model_version": "dropout-lightgbm-unweighted-v1.0.0+data.54918d85",
+  "decision_threshold": 0.13,
+  "test_rows": 664,
+  "test_dropout_rate": 0.3223,
+  "comparison_on_test": {
+    "B0_dummy_prior": {
+      "threshold": 0.32,
+      "pr_auc": 0.3223,
+      "roc_auc": 0.5,
+      "f1_macro": 0.2437,
+      "recall": 1.0,
+      "precision": 0.3223,
+      "brier": 0.2184,
+      "tp": 214,
+      "fp": 450,
+      "fn": 0,
+      "tn": 0,
+      "flag_rate": 1.0,
+      "cost_per_100": 67.7711
+    },
+    "B1_heuristic_rule": {
+      "threshold": 0.5,
+      "pr_auc": 0.6946,
+      "roc_auc": 0.8374,
+      "f1_macro": 0.8436,
+      "recall": 0.757,
+      "precision": 0.8141,
+      "brier": 0.1151,
+      "tp": 162,
+      "fp": 37,
+      "fn": 52,
+      "tn": 413,
+      "flag_rate": 0.2997,
+      "cost_per_100": 44.7289
+    },
+    "B2_logreg_balanced": {
+      "threshold": 0.27,
+      "pr_auc": 0.9076,
+      "roc_auc": 0.9364,
+      "f1_macro": 0.8009,
+      "recall": 0.9206,
+      "precision": 0.6438,
+      "brier": 0.0921,
+      "tp": 197,
+      "fp": 109,
+      "fn": 17,
+      "tn": 341,
+      "flag_rate": 0.4608,
+      "cost_per_100": 29.2169
+    },
+    "M1_random_forest_balanced": {
+      "threshold": 0.22,
+      "pr_auc": 0.9114,
+      "roc_auc": 0.9355,
+      "f1_macro": 0.8195,
+      "recall": 0.9159,
+      "precision": 0.6735,
+      "brier": 0.0828,
+      "tp": 196,
+      "fp": 95,
+      "fn": 18,
+      "tn": 355,
+      "flag_rate": 0.4383,
+      "cost_per_100": 27.8614
+    },
+    "M2_lightgbm_weighted": {
+      "threshold": 0.23,
+      "pr_auc": 0.9168,
+      "roc_auc": 0.9388,
+      "f1_macro": 0.8029,
+      "recall": 0.9299,
+      "precision": 0.644,
+      "brier": 0.0848,
+      "tp": 199,
+      "fp": 110,
+      "fn": 15,
+      "tn": 340,
+      "flag_rate": 0.4654,
+      "cost_per_100": 27.8614
+    },
+    "M3_lightgbm_unweighted": {
+      "threshold": 0.13,
+      "pr_auc": 0.9194,
+      "roc_auc": 0.9403,
+      "f1_macro": 0.7913,
+      "recall": 0.9299,
+      "precision": 0.6278,
+      "brier": 0.0762,
+      "tp": 199,
+      "fp": 118,
+      "fn": 15,
+      "tn": 332,
+      "flag_rate": 0.4774,
+      "cost_per_100": 29.0663
+    }
+  },
+  "selected_model_at_0.5": {
+    "threshold": 0.5,
+    "pr_auc": 0.9194,
+    "roc_auc": 0.9403,
+    "f1_macro": 0.8871,
+    "recall": 0.8084,
+    "precision": 0.8827,
+    "brier": 0.0762,
+    "tp": 173,
+    "fp": 23,
+    "fn": 41,
+    "tn": 427,
+    "flag_rate": 0.2952,
+    "cost_per_100": 34.3373
+  },
+  "bootstrap_95ci_selected": {
+    "pr_auc": [
+      0.8913,
+      0.9439
+    ],
+    "recall": [
+      0.8955,
+      0.9604
+    ],
+    "precision": [
+      0.5756,
+      0.6849
+    ],
+    "f1_macro": [
+      0.761,
+      0.824
+    ]
+  },
+  "cost_ratio_sensitivity": [
+    {
+      "fn_fp_cost_ratio": 2,
+      "threshold": 0.33,
+      "test_cost_per_100_at_this_ratio": 15.4,
+      "recall": 0.879,
+      "precision": 0.79,
+      "flag_rate": 0.358
+    },
+    {
+      "fn_fp_cost_ratio": 3,
+      "threshold": 0.22,
+      "test_cost_per_100_at_this_ratio": 19.4,
+      "recall": 0.907,
+      "precision": 0.738,
+      "flag_rate": 0.396
+    },
+    {
+      "fn_fp_cost_ratio": 5,
+      "threshold": 0.13,
+      "test_cost_per_100_at_this_ratio": 29.1,
+      "recall": 0.93,
+      "precision": 0.628,
+      "flag_rate": 0.477
+    },
+    {
+      "fn_fp_cost_ratio": 10,
+      "threshold": 0.09,
+      "test_cost_per_100_at_this_ratio": 39.9,
+      "recall": 0.949,
+      "precision": 0.567,
+      "flag_rate": 0.539
+    }
+  ],
+  "slices": [
+    {
+      "slice": "gender",
+      "group": "female",
+      "n": 420,
+      "dropout_rate": 0.233,
+      "recall": 0.878,
+      "precision": 0.566,
+      "fpr": 0.205
+    },
+    {
+      "slice": "gender",
+      "group": "male",
+      "n": 244,
+      "dropout_rate": 0.475,
+      "recall": 0.974,
+      "precision": 0.685,
+      "fpr": 0.406
+    },
+    {
+      "slice": "scholarship_holder",
+      "group": "no",
+      "n": 501,
+      "dropout_rate": 0.401,
+      "recall": 0.935,
+      "precision": 0.662,
+      "fpr": 0.32
+    },
+    {
+      "slice": "scholarship_holder",
+      "group": "yes",
+      "n": 163,
+      "dropout_rate": 0.08,
+      "recall": 0.846,
+      "precision": 0.333,
+      "fpr": 0.147
+    },
+    {
+      "slice": "age_at_enrollment",
+      "group": "21-25",
+      "n": 134,
+      "dropout_rate": 0.336,
+      "recall": 0.933,
+      "precision": 0.592,
+      "fpr": 0.326
+    },
+    {
+      "slice": "age_at_enrollment",
+      "group": "<=20",
+      "n": 368,
+      "dropout_rate": 0.198,
+      "recall": 0.89,
+      "precision": 0.481,
+      "fpr": 0.237
+    },
+    {
+      "slice": "age_at_enrollment",
+      "group": ">25",
+      "n": 162,
+      "dropout_rate": 0.593,
+      "recall": 0.958,
+      "precision": 0.829,
+      "fpr": 0.288
+    },
+    {
+      "slice": "attendance",
+      "group": "daytime",
+      "n": 587,
+      "dropout_rate": 0.31,
+      "recall": 0.929,
+      "precision": 0.617,
+      "fpr": 0.259
+    },
+    {
+      "slice": "attendance",
+      "group": "evening",
+      "n": 77,
+      "dropout_rate": 0.416,
+      "recall": 0.938,
+      "precision": 0.698,
+      "fpr": 0.289
+    },
+    {
+      "slice": "debtor",
+      "group": "no",
+      "n": 574,
+      "dropout_rate": 0.28,
+      "recall": 0.907,
+      "precision": 0.601,
+      "fpr": 0.235
+    },
+    {
+      "slice": "debtor",
+      "group": "yes",
+      "n": 90,
+      "dropout_rate": 0.589,
+      "recall": 1.0,
+      "precision": 0.716,
+      "fpr": 0.568
+    }
+  ],
+  "permutation_importance_val": [
+    {
+      "feature": "curricular_units_2nd_sem_approved",
+      "mean": 0.2165,
+      "std": 0.0153
+    },
+    {
+      "feature": "tuition_fees_up_to_date",
+      "mean": 0.0573,
+      "std": 0.0141
+    },
+    {
+      "feature": "curricular_units_1st_sem_approved",
+      "mean": 0.0428,
+      "std": 0.0052
+    },
+    {
+      "feature": "curricular_units_2nd_sem_enrolled",
+      "mean": 0.0143,
+      "std": 0.004
+    },
+    {
+      "feature": "age_at_enrollment",
+      "mean": 0.012,
+      "std": 0.0047
+    },
+    {
+      "feature": "curricular_units_1st_sem_enrolled",
+      "mean": 0.0091,
+      "std": 0.0028
+    },
+    {
+      "feature": "mothers_occupation",
+      "mean": 0.0062,
+      "std": 0.0017
+    },
+    {
+      "feature": "curricular_units_2nd_sem_evaluations",
+      "mean": 0.006,
+      "std": 0.0022
+    },
+    {
+      "feature": "debtor",
+      "mean": 0.0055,
+      "std": 0.0029
+    },
+    {
+      "feature": "course",
+      "mean": 0.0053,
+      "std": 0.0028
+    }
+  ]
+}

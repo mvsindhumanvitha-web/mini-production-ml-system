@@ -1,0 +1,101 @@
+{
+  "rerun_folder": "runs/20261127T183030Z",
+  "deterministic": [
+    {
+      "check": "Data split manifest",
+      "identical": true
+    },
+    {
+      "check": "Leakage audit",
+      "identical": true
+    },
+    {
+      "check": "Model selection + threshold",
+      "identical": true
+    },
+    {
+      "check": "Test-set metrics, CIs, slices, sensitivity",
+      "identical": true
+    },
+    {
+      "check": "Robustness outcomes",
+      "identical": true
+    },
+    {
+      "check": "Drift: stable batch",
+      "identical": true
+    },
+    {
+      "check": "Drift: economic-shock batch",
+      "identical": true
+    },
+    {
+      "check": "Drift: data-quality incident",
+      "identical": true
+    },
+    {
+      "check": "Model metadata (version, threshold, ...)",
+      "identical": true
+    },
+    {
+      "check": "Batch run summary (counts, flag rate)",
+      "identical": true
+    },
+    {
+      "check": "Batch predictions (664 students)",
+      "identical": true
+    }
+  ],
+  "performance": [
+    {
+      "metric": "API p50 (ms)",
+      "submitted": 15.2,
+      "rerun": 15.59,
+      "status": ""
+    },
+    {
+      "metric": "API p95 (ms)  [requirement <= 100]",
+      "submitted": 22.36,
+      "rerun": 23.27,
+      "status": "PASS"
+    },
+    {
+      "metric": "API p99 (ms)",
+      "submitted": 28.41,
+      "rerun": 29.89,
+      "status": ""
+    },
+    {
+      "metric": "API error rate  [requirement = 0]",
+      "submitted": 0.0,
+      "rerun": 0.0,
+      "status": "PASS"
+    },
+    {
+      "metric": "Batch 100k rows total (s)  [requirement <= 60]",
+      "submitted": 2.8488,
+      "rerun": 2.9158,
+      "status": "PASS"
+    },
+    {
+      "metric": "Batch scoring (rows/s)",
+      "submitted": 55211.4,
+      "rerun": 52636.8,
+      "status": ""
+    }
+  ],
+  "model_version": "dropout-lightgbm-unweighted-v1.0.0+data.54918d85",
+  "confirmed": true,
+  "rerun_environment": {
+    "python": "3.13.18",
+    "platform": "Linux-6.18.44-fc-v880-x86_64-with-glibc2.39",
+    "cpu_count": 2,
+    "processor": "x86_64"
+  },
+  "submitted_environment": {
+    "python": "3.13.18",
+    "platform": "Linux-6.18.44-fc-v880-x86_64-with-glibc2.39",
+    "cpu_count": 2,
+    "processor": "x86_64"
+  }
+}

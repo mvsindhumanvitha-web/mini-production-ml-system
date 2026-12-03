@@ -1,0 +1,20 @@
+{
+  "cross_split_duplicate_feature_rows": {
+    "train_val": 0,
+    "train_test": 0,
+    "val_test": 0
+  },
+  "id_overlap": 0,
+  "forbidden_cols_in_features": [],
+  "top5_single_feature_auc_train": {
+    "curricular_units_2nd_sem_approved": 0.8557,
+    "curricular_units_1st_sem_approved": 0.8146,
+    "curricular_units_2nd_sem_grade": 0.8113,
+    "curricular_units_1st_sem_grade": 0.7776,
+    "age_at_enrollment": 0.6739
+  },
+  "suspicious_proxy_features": [],
+  "preprocessing_fit_scope": "train partition only (sklearn Pipeline; verified by tests/test_pipeline.py)",
+  "threshold_and_model_selection_scope": "validation partition only; test used once in evaluate.py",
+  "passed": true
+}

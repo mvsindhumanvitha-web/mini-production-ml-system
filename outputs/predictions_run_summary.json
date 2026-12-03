@@ -1,0 +1,28 @@
+{
+  "run_id": "20261127T182418Z",
+  "input": "data/inference/unseen_students.csv",
+  "output": "outputs/predictions.csv",
+  "rows_in": 664,
+  "rows_scored": 664,
+  "rows_rejected": 0,
+  "reject_reasons": {},
+  "imputed_columns": [],
+  "score_sources": [
+    "model"
+  ],
+  "model_version": "dropout-lightgbm-unweighted-v1.0.0+data.54918d85",
+  "decision_threshold": 0.13,
+  "flag_rate": 0.4774,
+  "timing_s": {
+    "load": 0.0041,
+    "validate": 0.0348,
+    "model_load": 0.0966,
+    "score": 0.0472,
+    "write": 0.0045,
+    "total": 0.1873
+  },
+  "throughput_rows_per_s": {
+    "scoring_only": 14056.8,
+    "end_to_end": 3545.7
+  }
+}

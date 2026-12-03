@@ -1,0 +1,36 @@
+{
+  "source": "UCI ML Repository #697 - Predict Students' Dropout and Academic Success (CC BY 4.0)",
+  "raw_sha256": "54918d8505ce69fefd9c2874090f9a074a2ef6ad358c922d4b6b455e83b505c1",
+  "n_rows": 4424,
+  "n_raw_features": 36,
+  "random_state": 42,
+  "splits": {
+    "train": {
+      "rows": 3096,
+      "dropout_rate": 0.3211,
+      "class_counts": {
+        "Graduate": 1546,
+        "Dropout": 994,
+        "Enrolled": 556
+      }
+    },
+    "val": {
+      "rows": 664,
+      "dropout_rate": 0.3208,
+      "class_counts": {
+        "Graduate": 332,
+        "Dropout": 213,
+        "Enrolled": 119
+      }
+    },
+    "test": {
+      "rows": 664,
+      "dropout_rate": 0.3223,
+      "class_counts": {
+        "Graduate": 331,
+        "Dropout": 214,
+        "Enrolled": 119
+      }
+    }
+  }
+}

@@ -1,0 +1,391 @@
+{
+  "model_version": "dropout-lightgbm-unweighted-v1.0.0+data.54918d85",
+  "model_name": "M3_lightgbm_unweighted",
+  "created_utc": "2026-11-27T18:23:59+00:00",
+  "decision_threshold": 0.13,
+  "cost_assumption": {
+    "cost_fn": 5.0,
+    "cost_fp": 1.0
+  },
+  "raw_features": [
+    "marital_status",
+    "application_mode",
+    "course",
+    "previous_qualification",
+    "nationality",
+    "mothers_qualification",
+    "fathers_qualification",
+    "mothers_occupation",
+    "fathers_occupation",
+    "daytime_evening_attendance",
+    "displaced",
+    "educational_special_needs",
+    "debtor",
+    "tuition_fees_up_to_date",
+    "gender",
+    "scholarship_holder",
+    "international",
+    "application_order",
+    "previous_qualification_grade",
+    "admission_grade",
+    "age_at_enrollment",
+    "curricular_units_1st_sem_credited",
+    "curricular_units_1st_sem_enrolled",
+    "curricular_units_1st_sem_evaluations",
+    "curricular_units_1st_sem_approved",
+    "curricular_units_1st_sem_grade",
+    "curricular_units_1st_sem_without_evaluations",
+    "curricular_units_2nd_sem_credited",
+    "curricular_units_2nd_sem_enrolled",
+    "curricular_units_2nd_sem_evaluations",
+    "curricular_units_2nd_sem_approved",
+    "curricular_units_2nd_sem_grade",
+    "curricular_units_2nd_sem_without_evaluations",
+    "unemployment_rate",
+    "inflation_rate",
+    "gdp"
+  ],
+  "engineered_features": [
+    "approval_rate_1st_sem",
+    "approval_rate_2nd_sem",
+    "overall_approval_rate",
+    "grade_trend",
+    "eval_success_rate",
+    "financial_risk_flag"
+  ],
+  "train_rows": 3096,
+  "train_dropout_rate": 0.3211,
+  "validation_metrics_at_threshold": {
+    "pr_auc": 0.8443,
+    "roc_auc": 0.895,
+    "f1_macro": 0.7593,
+    "recall": 0.8779,
+    "precision": 0.5955
+  },
+  "comparison_thresholds": {
+    "B0_dummy_prior": 0.32,
+    "B1_heuristic_rule": 0.79,
+    "B2_logreg_balanced": 0.27,
+    "M1_random_forest_balanced": 0.22,
+    "M2_lightgbm_weighted": 0.23,
+    "M3_lightgbm_unweighted": 0.13
+  },
+  "fallback": {
+    "rule": "overall approval rate < 0.5 OR tuition not up to date",
+    "p_flagged": 0.7935,
+    "p_not_flagged": 0.1213,
+    "prior": 0.3211
+  },
+  "feature_ranges": {
+    "application_order": [
+      0.0,
+      9.0
+    ],
+    "previous_qualification_grade": [
+      95.0,
+      190.0
+    ],
+    "admission_grade": [
+      95.0,
+      190.0
+    ],
+    "age_at_enrollment": [
+      17.0,
+      70.0
+    ],
+    "curricular_units_1st_sem_credited": [
+      0.0,
+      20.0
+    ],
+    "curricular_units_1st_sem_enrolled": [
+      0.0,
+      26.0
+    ],
+    "curricular_units_1st_sem_evaluations": [
+      0.0,
+      45.0
+    ],
+    "curricular_units_1st_sem_approved": [
+      0.0,
+      26.0
+    ],
+    "curricular_units_1st_sem_grade": [
+      0.0,
+      18.875
+    ],
+    "curricular_units_1st_sem_without_evaluations": [
+      0.0,
+      12.0
+    ],
+    "curricular_units_2nd_sem_credited": [
+      0.0,
+      19.0
+    ],
+    "curricular_units_2nd_sem_enrolled": [
+      0.0,
+      23.0
+    ],
+    "curricular_units_2nd_sem_evaluations": [
+      0.0,
+      33.0
+    ],
+    "curricular_units_2nd_sem_approved": [
+      0.0,
+      20.0
+    ],
+    "curricular_units_2nd_sem_grade": [
+      0.0,
+      18.571428571428573
+    ],
+    "curricular_units_2nd_sem_without_evaluations": [
+      0.0,
+      12.0
+    ],
+    "unemployment_rate": [
+      7.6,
+      16.2
+    ],
+    "inflation_rate": [
+      -0.8,
+      3.7
+    ],
+    "gdp": [
+      -4.06,
+      3.51
+    ]
+  },
+  "known_categories": {
+    "marital_status": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "application_mode": [
+      1,
+      2,
+      5,
+      7,
+      10,
+      15,
+      16,
+      17,
+      18,
+      26,
+      27,
+      39,
+      42,
+      43,
+      44,
+      51,
+      53,
+      57
+    ],
+    "course": [
+      33,
+      171,
+      8014,
+      9003,
+      9070,
+      9085,
+      9119,
+      9130,
+      9147,
+      9238,
+      9254,
+      9500,
+      9556,
+      9670,
+      9773,
+      9853,
+      9991
+    ],
+    "previous_qualification": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      9,
+      10,
+      12,
+      14,
+      15,
+      19,
+      38,
+      39,
+      40,
+      42,
+      43
+    ],
+    "nationality": [
+      1,
+      2,
+      6,
+      11,
+      13,
+      14,
+      21,
+      22,
+      24,
+      26,
+      41,
+      62,
+      100,
+      101,
+      103,
+      105,
+      108
+    ],
+    "mothers_qualification": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      9,
+      10,
+      11,
+      12,
+      14,
+      18,
+      19,
+      22,
+      26,
+      29,
+      30,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44
+    ],
+    "fathers_qualification": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      9,
+      10,
+      11,
+      12,
+      14,
+      18,
+      19,
+      20,
+      22,
+      25,
+      26,
+      27,
+      29,
+      30,
+      31,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44
+    ],
+    "mothers_occupation": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      90,
+      99,
+      122,
+      123,
+      131,
+      132,
+      134,
+      141,
+      143,
+      144,
+      151,
+      152,
+      153,
+      171,
+      173,
+      175,
+      191,
+      192,
+      193,
+      194
+    ],
+    "fathers_occupation": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      90,
+      99,
+      101,
+      102,
+      103,
+      112,
+      122,
+      123,
+      131,
+      135,
+      141,
+      143,
+      144,
+      151,
+      152,
+      153,
+      154,
+      161,
+      163,
+      171,
+      172,
+      175,
+      181,
+      182,
+      183,
+      192,
+      193,
+      194,
+      195
+    ]
+  },
+  "training_data_sha256": "54918d8505ce69fefd9c2874090f9a074a2ef6ad358c922d4b6b455e83b505c1",
+  "environment": {
+    "python": "3.13.18",
+    "scikit_learn": "1.9.1",
+    "lightgbm": "4.7.0",
+    "pandas": "3.0.5",
+    "numpy": "2.5.3"
+  }
+}

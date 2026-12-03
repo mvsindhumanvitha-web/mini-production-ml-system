@@ -1,0 +1,14 @@
+digraph P {
+  rankdir=LR; graph [fontname="Helvetica", fontsize=10, nodesep=0.2, ranksep=0.25, pad=0.1];
+  node [shape=box, style="rounded,filled", fontname="Helvetica", fontsize=9, fillcolor="#f4f3f0", color="#8a8985"];
+  edge [color="#52514e", arrowsize=0.6, fontname="Helvetica", fontsize=8];
+  in  [label="36 raw inputs\n(JSON row or CSV chunk)", shape=note, fillcolor="#e8f0fb"];
+  fe  [label="FeatureEngineer\n+6 features: approval rates,\ngrade trend, eval success,\nfinancial-risk flag"];
+  subgraph cluster_ct { label="ColumnTransformer (fitted on TRAIN only)"; style="rounded,dashed"; color="#2a78d6"; fontcolor="#2a78d6";
+    num [label="25 numeric:\nmedian impute → clip to\ntrain range → standardize"];
+    cat [label="9 nominal codes:\nmode impute → one-hot\n(<20 obs / unseen → 'infrequent')"];
+    bin [label="8 binary:\nmode impute"]; }
+  m   [label="LightGBM\n300 trees · 15 leaves\nlr 0.02", fillcolor="#fff4e0", color="#eb6834"];
+  out [label="p(dropout)\n≥0.13 → flag\n≥0.60 → high band", shape=note, fillcolor="#e6f6ef"];
+  in -> fe; fe -> num; fe -> cat; fe -> bin; num -> m; cat -> m; bin -> m; m -> out;
+}

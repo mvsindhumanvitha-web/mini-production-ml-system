@@ -1,0 +1,28 @@
+Comparing rerun  runs/20261127T183030Z
+with submitted   reports/ + artifacts/ (cited in the PDF)
+
+1) DETERMINISTIC RESULTS - must be identical
+   [IDENTICAL] Data split manifest
+   [IDENTICAL] Leakage audit
+   [IDENTICAL] Model selection + threshold
+   [IDENTICAL] Test-set metrics, CIs, slices, sensitivity
+   [IDENTICAL] Robustness outcomes
+   [IDENTICAL] Drift: stable batch
+   [IDENTICAL] Drift: economic-shock batch
+   [IDENTICAL] Drift: data-quality incident
+   [IDENTICAL] Model metadata (version, threshold, ...)
+   [IDENTICAL] Batch run summary (counts, flag rate)
+   [IDENTICAL] Batch predictions for all 664 unseen students
+   Model version (both): dropout-lightgbm-unweighted-v1.0.0+data.54918d85
+
+2) HARDWARE-DEPENDENT RESULTS - cannot be identical; must still meet the stated requirements
+   metric                                               submitted  this rerun   status
+   API p50 (ms)                                              15.2       15.59   
+   API p95 (ms)  [requirement <= 100]                       22.36       23.27   PASS
+   API p99 (ms)                                             28.41       29.89   
+   API error rate  [requirement = 0]                          0.0         0.0   PASS
+   Batch 100k rows total (s)  [requirement <= 60]          2.8488      2.9158   PASS
+   Batch scoring (rows/s)                                 55211.4     52636.8   
+   (submitted on: 2 vCPU, Python 3.13.18; rerun on: 2 vCPU, Python 3.13.18)
+
+RESULT: REPRODUCTION CONFIRMED - every deterministic number matches the PDF and all performance requirements are met.
